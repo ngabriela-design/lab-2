@@ -1,0 +1,368 @@
+/*
+    Natalie DeFrates
+    Lab 2: Transitions and Animations - CSS Style Page
+    Feb 12, 2026
+ */
+ @charset "UTF-8";
+
+ header, main, nav, footer, img, h1, ul, figure {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/**************** Style rules for mobile viewport*****************/
+
+/* Style rule to hide tab-desk class */
+.tab-desk {
+    display: none;
+}
+/* Style rules for header content */
+header {
+    text-align: center;
+    background-image: url(Lab-0/comp2page/images/grass.jpg);
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    margin-top: 0.5em;
+}
+
+h1{
+   text-align: center;
+
+}
+h2{
+   text-align: center; 
+}
+
+
+/* Style rules for navigation area */
+nav{
+	width: 75%;
+	padding:10px;
+	background-color: transparent;
+	margin:0 auto;/*centers the layout in browser*/
+}
+
+nav ul {
+    list-style-type: none;
+    margin:0 auto;
+	list-style:none;
+	text-align: center;
+	background-color: transparent;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: Verdana, Arial, sans-serif;
+    font-weight: bold;
+    border-top: 1px solid ;
+    display:inline-block;
+    margin:0 auto;
+}
+
+/* Style rules for main content */
+body{
+    background-image:url(Lab-0/comp2page/images/bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+   
+}
+
+p {
+    color: black;
+    text-wrap: balance;
+    font-size:medium;
+    font-family: Garamond, 'Times New Roman', serif;
+    text-align: center;
+    font-size: .75em;
+}
+
+img{
+    position: center;
+    width: 50%;
+    border: solid bisque 5px;
+    border-radius: 50%;
+    height:auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+#pamper, #full, #basic {
+    margin: 0 2%;
+}
+
+/* Style rules for footer content */
+footer {
+    text-align: center;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 600px), print{ 
+    /* Tablet Viewport: Show tab-desk class, hide mobile class */
+    .tab-desk {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+header {
+    text-align: center;
+    background-image: url(Lab-0/comp2page/images/grass.jpg);
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    margin-top: 0.5em;
+}
+h1{
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-weight: bold;
+    color:black;
+    text-shadow: 2px 2px 5px ;
+    text-wrap: balance;
+    text-align: center;
+    margin:0 auto;
+}
+    
+    /* Tablet Viewport: Style rules for nav area */
+nav{
+	width: 75%;
+	padding:10px;
+	background-color: transparent;
+	margin:0 auto;/*centers the layout in browser*/
+}
+
+nav ul {
+    list-style-type: none;
+    margin:0 auto;
+	list-style:none;
+	text-align: center;
+	background-color: transparent;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: Verdana, Arial, sans-serif;
+    font-weight: bold;
+    border-top: 1px solid ;
+    display:inline-block;
+    margin:0 auto;
+}
+
+/* Style rule for hero image */
+#hero {
+    clear: center;
+    position: center;
+    width: 50%;
+    border: solid 5px;
+    height:auto;
+    display: block;
+    margin: 0 auto;
+}
+.round {
+    border-radius: 75%;
+
+}
+
+section {
+    text-align: center;
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 1em;
+    color: black;
+    margin: 0 5%;
+}
+
+body{
+    background-image:url(Lab-0/comp2page/images/bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+footer {
+    text-align: center;
+    background-color: #19380F;
+    font-size: 0.85em;
+    color: bisque;
+    font-weight: bold;
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width:1024px), print{
+    
+    /* Desktop Viewport: Show tab-desk class, hide mobile class */
+    .tablet-desktop {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+    
+    /* Desktop Viewport:Style rules for header content */
+ header {
+    text-align: center;
+    background-image: url(Lab-0/comp2page/images/grass.jpg);
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    margin-top: 0.5em;
+}
+
+h1{
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-weight: bold;
+    color:aliceblue;
+    text-shadow: 2px 2px 5px ;
+    text-wrap: balance;
+    text-align: center;
+    margin:0 auto;
+}
+h2{
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-weight: bold;
+    color:aliceblue;
+    text-shadow: 2px 2px 5px ;
+    margin:0 auto;
+}
+h3{
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-weight: bold;
+    color:aliceblue;
+    text-shadow: 2px 2px 5px ;
+    margin:0 auto;
+}
+body{
+    background-image:url(Lab-0/comp2page/images/bg.jpg);
+    background-size: fill;
+    background-attachment: fixed;
+}
+
+section {
+    text-align: center;
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 1em;
+    color: black;
+    margin: 0 5%;
+}
+
+    /* Desktop Viewport: Style rules for nav area */
+nav{
+	width: 75%;
+	padding:10px;
+	background-color: transparent;
+	margin:0 auto;/*centers the layout in browser*/
+}
+
+nav ul {
+    list-style-type: none;
+    margin:0 auto;
+	list-style:none;
+	text-align: center;
+	background-color: transparent;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: Verdana, Arial, sans-serif;
+    font-weight: bold;
+    border-top: 1px solid ;
+    display:inline-block;
+    margin:0 auto;
+}
+	
+/* Style rule for hero image */
+#hero {
+    clear: center;
+    position: center;
+    width: 50%;
+    border: solid 5px;
+    height:auto;
+    display: block;
+    margin: 0 auto;
+}
+.round {
+    border-radius: 75%;
+
+}
+
+footer {
+    text-align: center;
+    background-color: #19380F;
+    font-size: 0.85em;
+    color: bisque;
+    font-weight: bold;
+}
+}
+
+/* Media Query for Large Desktop Viewport */
+@media screen and (min-width:1920px), print {
+    /* Desktop Viewport: Show tab-desk class, hide mobile class */
+.tablet-desktop {
+        display: block;
+    }
+
+header {
+    text-align: center;
+    background-image: url(comp2page/images/grass.jpg);
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    margin-top: 0.5em;
+}
+
+h1{
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-weight: bold;
+    color:aliceblue;
+    text-shadow: 2px 2px 5px ;
+    text-wrap: balance;
+    text-align: center;
+    margin:0 auto;
+}
+
+    /* Large Desktop Viewport: Style rules for nav area */
+/* Style rule for hero image */
+#hero {
+    clear: center;
+    position: center;
+    width: 50%;
+    border: solid 5px;
+    height:auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+nav{
+	width: 75%;
+	padding:10px;
+	background-color: transparent;
+	margin:0 auto;/*centers the layout in browser*/
+}
+
+nav ul {
+    list-style-type: none;
+    margin:0 auto;
+	list-style:none;
+	text-align: center;
+	background-color: transparent;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: Verdana, Arial, sans-serif;
+    font-weight: bold;
+    border-top: 1px solid ;
+    display:inline-block;
+    margin:0 auto;
+}
+
+
+    footer {
+    text-align: center;
+    background-color: #19380F;
+    font-size: 0.85em;
+    color: bisque;
+    font-weight: bold;
+}
+}
+}
