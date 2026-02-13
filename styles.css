@@ -56,7 +56,7 @@ div {
 .grid{
     display: grid;
     grid-template-columns:'section1' ;
-    grid-template-rows: 'nav', 'section2', 'projects','header';
+    grid-template-rows: 'nav', 'section2', 'projects','header', 'info';
     gap: 30%;
     padding: 10px;
 }
