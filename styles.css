@@ -11,6 +11,21 @@
     display: none;
 }
 
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.fadeInUp-animation {
+  animation: 1.5s fadeInUp;
+}
+
 header{
     grid-area: header;
     position: sticky;
@@ -39,31 +54,30 @@ div {
 }
 
 .grid{
-        display: grid;
-        grid-template-columns:'section1' ;
-        grid-template-rows: 'nav', 'section2', 'projects','header';
-        gap: 30%;
-        padding: 10px;
-    }
+    display: grid;
+    grid-template-columns:'section1' ;
+    grid-template-rows: 'nav', 'section2', 'projects','header';
+    gap: 30%;
+    padding: 10px;
+}
 
 h1{
    text-align: right;
    font-family: 'Oswald','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-
 }
 
 h2{
     display: flex;
-    background-color: #97BECF 50;
+    background-color: #97BECF;
     text-align: center; 
     font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .section1{
-    background-color: #97BECF;
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
     margin: 0 auto;
     box-shadow: #606F8A 4px 4px;
-    
+    animation: fadeInUp;
 }
 .section2{
     background-color: #97BECF;
@@ -115,7 +129,7 @@ body{
 a:link, a:visited{
 	display:block;
 	width:100px;
-	color:#E3E2DE;
+	color:#5F9C9C;
 	font-weight:bold;
 	padding: 3px;
 }
@@ -156,7 +170,7 @@ header {
 }
 
 .info{
-    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
+    background-color: #97BECF;
     margin-right: 65%;
     box-shadow: #606F8A 4px 0 10px;
 }
@@ -173,7 +187,7 @@ h1{
 
 h2{
     display: flex;
-    background-color: #97BECF 50;
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
     text-align: center; 
     font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -218,10 +232,10 @@ nav li {
 }
 
 .section1{
-    background-color: #97BECF;
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
     margin: 0 auto;
     box-shadow: #606F8A 4px 4px;
-    
+    animation: fadeInUp;
 }
 .section2{
     background-color: #97BECF;
