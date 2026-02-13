@@ -25,21 +25,22 @@ header {
 
 h1{
    text-align: center;
-   font-family: 'Playwrite NZ Basic', 'Oswald';
+   font-family: 'Oswald';
 
 }
 h2{
    text-align: center; 
-   font-family: 'Oswald', 'Playwrite NZ Basic';
+   font-family: 'Oswald';
 }
 
 
 nav{
 	width: 75%;
 	padding:10px;
-	background-color: transparent;
 	margin:0 auto;
+    background-color: #5F9C9C 0.5;
 }
+
 
 nav ul {
     list-style-type: none;
@@ -47,14 +48,14 @@ nav ul {
     font-family: 'Josefin Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 	list-style:none;
 	text-align: center;
-	background-color: transparent;
+	background-color: #5F9C9C 0.5;
 }
 
 nav li {
     font-size: 1.5em;
     font-family: 'Josefin Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
-    border-top: 1px solid ;
+    background-color: #5F9C9C 0.5;
     display:inline-block;
     margin:0 auto;
 }
@@ -109,11 +110,11 @@ footer {
 
 header {
     text-align: center;
-    
+    background-color: #E9DDCE 0.35;
     font-family: 'Garamond', 'Times New Roman', serif;
     font-size: 2em;
-    margin-top: 0.5em;
 }
+
 h1{
     font-family: 'Garamond', 'Times New Roman', serif;
     font-weight: bold;
@@ -138,7 +139,7 @@ p {
 nav{
 	width: 75%;
 	padding:10px;
-	background-color: transparent;
+	background-color: #5F9C9C 0.5;
 	margin:0 auto;
 }
 
@@ -147,14 +148,12 @@ nav ul {
     margin:0 auto;
 	list-style:none;
 	text-align: center;
-	background-color: transparent;
+	background-color: #5F9C9C 0.5;
 }
 
 nav li {
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
     font-weight: bold;
-    border-top: 1px solid ;
+    background-color: #5F9C9C 0.5;
     display:inline-block;
     margin:0 auto;
 }
@@ -171,7 +170,6 @@ body{
     background-size: cover;
     background-attachment: fixed;
     background-image:url(images/pexels-olenkabohovyk-3646172.jpg);
-    animation: 3s ;
 }
 
 footer {
