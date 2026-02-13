@@ -61,7 +61,7 @@ nav li {
 
 /* Style rules for main content */
 body{
-    background-image:url();
+    background-image:url(images/pexels-olenkabohovyk-3646172.jpg);
     background-size: cover;
     background-attachment: fixed;
    
@@ -80,7 +80,6 @@ p {
 img{
     position: center;
     width: 50%;
-    border: solid bisque 5px;
     border-radius: 50%;
     height:auto;
     display: block;
@@ -124,13 +123,23 @@ h1{
     text-align: center;
     margin:0 auto;
 }
+
+p {
+    color: black;
+    text-wrap: balance;
+    font-size:medium;
+    animation: 3s infinite alternate slide-in;
+    font-family: Garamond, 'Times New Roman', serif;
+    text-align: center;
+    font-size: .75em;
+}
     
     /* Tablet Viewport: Style rules for nav area */
 nav{
 	width: 75%;
 	padding:10px;
 	background-color: transparent;
-	margin:0 auto;/*centers the layout in browser*/
+	margin:0 auto;
 }
 
 nav ul {
@@ -150,21 +159,6 @@ nav li {
     margin:0 auto;
 }
 
-/* Style rule for hero image */
-#hero {
-    clear: center;
-    position: center;
-    width: 50%;
-    border: solid 5px;
-    height:auto;
-    display: block;
-    margin: 0 auto;
-}
-.round {
-    border-radius: 75%;
-
-}
-
 section {
     text-align: center;
     font-family: 'Garamond', 'Times New Roman', serif;
@@ -176,14 +170,13 @@ section {
 body{
     background-size: cover;
     background-attachment: fixed;
-    
-    animation: 3s infinite alternate slide-in;
+    background-image:url(images/pexels-olenkabohovyk-3646172.jpg);
+    animation: 3s ;
 }
 
 footer {
     text-align: center;
     font-size: 0.85em;
-    
     font-weight: bold;
 }
 }
