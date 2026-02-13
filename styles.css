@@ -12,46 +12,79 @@
     display: none;
 }
 
-header {
-    font-size: 2em;
-    margin-top: 0.5em;
+header{
+    grid-area: header;
+    position: sticky;
+    margin: 10px;
+	padding:10px;
+
+	text-align: center;
+    margin:0 auto;
 }
 
+#container {
+    width:80%;
+    flex-direction: grid;
+    display: flex;
+	padding: 5px;
+}
+
+div {
+  column-count: 1;
+  column-width: 75%;
+
+}
+
+.grid{
+        display: grid;
+        grid-template-columns: 'header', 'section';
+        grid-template-rows: 'nav';
+        gap: 30%;
+        padding: 10px;
+    }
+
 h1{
-   text-align: center;
+   text-align: right;
    font-family: 'Oswald','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 }
+
 h2{
    text-align: center; 
    font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
-nav{
-	width: 75%;
-	padding:10px;
-	margin:0 auto;
-    background-color: #5F9C9C 0.5;
+section{
+    background-color: #97BECF;
+    box-shadow: #606F8A 4px 4px;
+    
 }
 
-
-nav ul {
-    list-style-type: none;
-    margin:0 auto;
-    font-family: 'Josefin Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+nav ul{
+    position: sticky;
+	margin:0 auto;
 	list-style:none;
 	text-align: center;
-	background-color: #5F9C9C 0.5;
+	background-color: #606F8A;
+}
+nav li{
+	display:inline-block;
+	margin:0 auto;
+    grid-area: nav;
 }
 
-nav li {
-    font-size: 1.5em;
-    font-family: 'Josefin Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-weight: bold;
-    background-color: #5F9C9C 0.5;
-    display:inline-block;
-    margin:0 auto;
+nav a:link, a:visited{
+	display:block;
+	width:100px;
+	color:#E3E2DE;
+	font-weight:bold;
+	padding: 3px;
+}
+
+nav a:hover{
+	background-color: #97BECF;
+    color:#E9DDCE;
+    animation-delay: 3ms;
 }
 
 /* Style rules for main content */
@@ -81,23 +114,16 @@ p {
 }
 
 img{
-    position: center;
-    width: 50%;
-    border-radius: 50%;
-    height:auto;
+    position: left;
+    width: 35%;
+    height: 35%;
     display: block;
-    margin: 0 auto;
 }
 
-
-#pamper, #full, #basic {
-    margin: 0 2%;
-}
-
-/* Style rules for footer content */
 footer {
     text-align: center;
 }
+
 
 /* Media Query for Tablet Viewport */
 @media screen and (min-width: 600px), print{ 
@@ -120,10 +146,10 @@ header {
 h1{
     font-family: 'Garamond', 'Times New Roman', serif;
     font-weight: bold;
-    color:black;
-    text-shadow: 2px 2px 5px ;
+    color:#E3E2DE;
+    text-shadow: 2px 2px 5px #97BECF;
     text-wrap: balance;
-    text-align: center;
+    text-align: right;
     margin:0 auto;
 }
 
@@ -135,6 +161,12 @@ p {
     font-family: Garamond, 'Times New Roman', serif;
     text-align: center;
     font-size: .75em;
+}
+
+img{
+    position: left;
+    width: 35%;
+    height: 35%;
 }
     
     /* Tablet Viewport: Style rules for nav area */
