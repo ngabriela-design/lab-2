@@ -15,9 +15,6 @@
 header{
     grid-area: header;
     position: sticky;
-    margin: 10px;
-	padding:10px;
-
 	text-align: center;
     margin:0 auto;
 }
@@ -37,8 +34,8 @@ div {
 
 .grid{
         display: grid;
-        grid-template-columns: 'header', 'section';
-        grid-template-rows: 'nav';
+        grid-template-columns: 'header', 'section1' ;
+        grid-template-rows: 'nav', 'section2', 'projects';
         gap: 30%;
         padding: 10px;
     }
@@ -50,14 +47,29 @@ h1{
 }
 
 h2{
-   text-align: center; 
-   font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    background-color: #97BECF 50;
+    text-align: center; 
+    font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-section{
+.section1{
     background-color: #97BECF;
+    margin-left: 45%;
+    margin-right: 45%;
     box-shadow: #606F8A 4px 4px;
     
+}
+.section2{
+    background-color: #97BECF;
+    margin-right: 65%;
+    box-shadow: #606F8A 4px 4px;
+    
+}
+
+.info{
+    background-color: #97BECF;
+    margin-left: 75%; 
 }
 
 nav ul{
@@ -95,6 +107,14 @@ body{
    
 }
 
+a:link, a:visited{
+	display:block;
+	width:100px;
+	color:#E3E2DE;
+	font-weight:bold;
+	padding: 3px;
+}
+
 .container div.projects{
     grid-area: projects;
 }
@@ -104,24 +124,11 @@ body{
     transition: box-shadow 0.3s;
 }
 
-p {
-    color: black;
-    text-wrap: balance;
-    font-size:medium;
-    font-family: Garamond, 'Times New Roman', serif;
-    text-align: center;
-    font-size: .75em;
-}
-
 img{
     position: left;
     width: 35%;
     height: 35%;
     display: block;
-}
-
-footer {
-    text-align: center;
 }
 
 
@@ -151,6 +158,10 @@ h1{
     text-wrap: balance;
     text-align: right;
     margin:0 auto;
+}
+
+h2{
+    font-family: 'Oswald', ''
 }
 
 p {
