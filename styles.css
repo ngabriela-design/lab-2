@@ -7,7 +7,6 @@
 
 /**************** Style rules for mobile viewport*****************/
 
-
 .tab-desk {
     display: none;
 }
@@ -18,6 +17,8 @@ header{
 	text-align: center;
     margin:0 auto;
 }
+
+
 
 #container {
     width:80%;
@@ -34,8 +35,8 @@ div {
 
 .grid{
         display: grid;
-        grid-template-columns: 'header', 'section1' ;
-        grid-template-rows: 'nav', 'section2', 'projects';
+        grid-template-columns:'section1' ;
+        grid-template-rows: 'nav', 'section2', 'projects','header';
         gap: 30%;
         padding: 10px;
     }
@@ -55,8 +56,7 @@ h2{
 
 .section1{
     background-color: #97BECF;
-    margin-left: 45%;
-    margin-right: 45%;
+    margin: 0 auto;
     box-shadow: #606F8A 4px 4px;
     
 }
