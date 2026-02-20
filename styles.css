@@ -5,97 +5,151 @@
  */
  @charset "UTF-8";
 
- header, main, nav, footer, img, h1, ul, figure {
-    margin: 0;
-    padding: 0;
-    border: 0;
-}
-
 /**************** Style rules for mobile viewport*****************/
 
-/* Style rule to hide tab-desk class */
 .tab-desk {
     display: none;
 }
-/* Style rules for header content */
-header {
-    text-align: center;
-    background-image: url(Lab-0/comp2page/images/grass.jpg);
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-size: 2em;
-    margin-top: 0.5em;
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.fadeInUp-animation {
+  animation: 1.5s fadeInUp;
+}
+
+header{
+    grid-area: header;
+    position: sticky;
+	text-align: center;
+    margin:0 auto;
+}
+
+.info{
+    background-color: #97BECF;
+    margin-right: 65%;
+    box-shadow: #606F8A 4px 4px;
+}
+
+
+#container {
+    width:80%;
+    flex-direction: grid;
+    display: flex;
+	padding: 5px;
+}
+
+div {
+  column-count: 1;
+  column-width: 75%;
+
+}
+
+.grid{
+    display: grid;
+    grid-template-columns:'section1' ;
+    grid-template-rows: 'nav', 'section2', 'projects','header', 'info';
+    gap: 30%;
+    padding: 10px;
 }
 
 h1{
-   text-align: center;
-
+   text-align: right;
+   font-family: 'Oswald','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 h2{
-   text-align: center; 
+    display: flex;
+    background-color: #97BECF;
+    text-align: center; 
+    font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
-/* Style rules for navigation area */
-nav{
-	width: 75%;
-	padding:10px;
-	background-color: transparent;
-	margin:0 auto;/*centers the layout in browser*/
+.section1{
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
+    margin: 0 auto;
+    box-shadow: #606F8A 4px 4px;
+    animation: fadeInUp;
+}
+.section2{
+    background-color: #97BECF;
+    margin-right: 65%;
+    box-shadow: #606F8A 4px 4px;
+    
 }
 
-nav ul {
-    list-style-type: none;
-    margin:0 auto;
+.info{
+    background-color: #97BECF;
+    margin-left: 75%; 
+}
+
+nav ul{
+    position: sticky;
+	margin:0 auto;
 	list-style:none;
 	text-align: center;
-	background-color: transparent;
+	background-color: #606F8A;
+}
+nav li{
+	display:inline-block;
+	margin:0 auto;
+    grid-area: nav;
 }
 
-nav li {
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
-    font-weight: bold;
-    border-top: 1px solid ;
-    display:inline-block;
-    margin:0 auto;
+nav a:link, a:visited{
+	display:block;
+	width:100px;
+	color:#E3E2DE;
+	font-weight:bold;
+	padding: 3px;
+}
+
+nav a:hover{
+	background-color: #97BECF;
+    color:#E9DDCE;
+    animation-delay: 3ms;
 }
 
 /* Style rules for main content */
 body{
-    background-image:url(Lab-0/comp2page/images/bg.jpg);
+    background-image:url(images/pexels-olenkabohovyk-3646172.jpg);
     background-size: cover;
     background-attachment: fixed;
    
 }
 
-p {
-    color: black;
-    text-wrap: balance;
-    font-size:medium;
-    font-family: Garamond, 'Times New Roman', serif;
-    text-align: center;
-    font-size: .75em;
+a:link, a:visited{
+	display:block;
+	width:100px;
+	color:#5F9C9C;
+	font-weight:bold;
+	padding: 3px;
+}
+
+.container div.projects{
+    grid-area: projects;
+}
+
+.container div.projects:hover{
+    animation: ease-in, 3s;
+    transition: box-shadow 0.3s;
 }
 
 img{
-    position: center;
-    width: 50%;
-    border: solid bisque 5px;
-    border-radius: 50%;
-    height:auto;
+    position: left;
+    width: 35%;
+    height: 35%;
     display: block;
-    margin: 0 auto;
 }
 
-
-#pamper, #full, #basic {
-    margin: 0 2%;
-}
-
-/* Style rules for footer content */
-footer {
-    text-align: center;
-}
 
 /* Media Query for Tablet Viewport */
 @media screen and (min-width: 600px), print{ 
@@ -110,27 +164,56 @@ footer {
 
 header {
     text-align: center;
-    background-image: url(Lab-0/comp2page/images/grass.jpg);
+    background-color: #E9DDCE 0.35;
     font-family: 'Garamond', 'Times New Roman', serif;
     font-size: 2em;
-    margin-top: 0.5em;
 }
+
+.info{
+    background-color: #97BECF;
+    margin-right: 65%;
+    box-shadow: #606F8A 4px 0 10px;
+}
+
 h1{
     font-family: 'Garamond', 'Times New Roman', serif;
     font-weight: bold;
-    color:black;
-    text-shadow: 2px 2px 5px ;
+    color:#E3E2DE;
+    text-shadow: 2px 0 5px #606F8A;
     text-wrap: balance;
-    text-align: center;
+    text-align: auto;
     margin:0 auto;
+}
+
+h2{
+    display: flex;
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
+    text-align: center; 
+    font-family: 'Oswald', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*p {
+    color: black;
+    text-wrap: balance;
+    font-size:medium;
+    animation: 3s infinite alternate slide-in;
+    font-family: Garamond, 'Times New Roman', serif;
+    text-align: center;
+    font-size: .75em;
+}*/
+
+img{
+    position: left;
+    width: 35%;
+    height: 35%;
 }
     
     /* Tablet Viewport: Style rules for nav area */
 nav{
 	width: 75%;
 	padding:10px;
-	background-color: transparent;
-	margin:0 auto;/*centers the layout in browser*/
+	background-color: #5F9C9C;
+	margin:0 auto;
 }
 
 nav ul {
@@ -138,231 +221,43 @@ nav ul {
     margin:0 auto;
 	list-style:none;
 	text-align: center;
-	background-color: transparent;
+	background-color: #5F9C9C;
 }
 
 nav li {
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
     font-weight: bold;
-    border-top: 1px solid ;
+    background-color: #5F9C9C;
     display:inline-block;
     margin:0 auto;
 }
 
-/* Style rule for hero image */
-#hero {
-    clear: center;
-    position: center;
-    width: 50%;
-    border: solid 5px;
-    height:auto;
-    display: block;
+.section1{
+    background-image: url(images/pexels-dav-h-58867999-7952505.jpg);
     margin: 0 auto;
+    box-shadow: #606F8A 4px 4px;
+    animation: fadeInUp;
 }
-.round {
-    border-radius: 75%;
-
+.section2{
+    background-color: #97BECF;
+    margin-right: 65%;
+    box-shadow: #606F8A 4px 4px;
+    
 }
 
-section {
-    text-align: center;
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-size: 1em;
-    color: black;
-    margin: 0 5%;
+.info{
+    background-color: #97BECF;
+    margin-left: 75%; 
 }
 
 body{
-    background-image:url(Lab-0/comp2page/images/bg.jpg);
     background-size: cover;
     background-attachment: fixed;
+    background-image:url(images/pexels-olenkabohovyk-3646172.jpg);
 }
 
 footer {
     text-align: center;
-    background-color: #19380F;
     font-size: 0.85em;
-    color: bisque;
     font-weight: bold;
-}
-
-/* Media Query for Desktop Viewport */
-@media screen and (min-width:1024px), print{
-    
-    /* Desktop Viewport: Show tab-desk class, hide mobile class */
-    .tablet-desktop {
-        display: block;
-    }
-
-    .mobile {
-        display: none;
-    }
-    
-    /* Desktop Viewport:Style rules for header content */
- header {
-    text-align: center;
-    background-image: url(Lab-0/comp2page/images/grass.jpg);
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-size: 2em;
-    margin-top: 0.5em;
-}
-
-h1{
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-weight: bold;
-    color:aliceblue;
-    text-shadow: 2px 2px 5px ;
-    text-wrap: balance;
-    text-align: center;
-    margin:0 auto;
-}
-h2{
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-weight: bold;
-    color:aliceblue;
-    text-shadow: 2px 2px 5px ;
-    margin:0 auto;
-}
-h3{
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-weight: bold;
-    color:aliceblue;
-    text-shadow: 2px 2px 5px ;
-    margin:0 auto;
-}
-body{
-    background-image:url(Lab-0/comp2page/images/bg.jpg);
-    background-size: fill;
-    background-attachment: fixed;
-}
-
-section {
-    text-align: center;
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-size: 1em;
-    color: black;
-    margin: 0 5%;
-}
-
-    /* Desktop Viewport: Style rules for nav area */
-nav{
-	width: 75%;
-	padding:10px;
-	background-color: transparent;
-	margin:0 auto;/*centers the layout in browser*/
-}
-
-nav ul {
-    list-style-type: none;
-    margin:0 auto;
-	list-style:none;
-	text-align: center;
-	background-color: transparent;
-}
-
-nav li {
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
-    font-weight: bold;
-    border-top: 1px solid ;
-    display:inline-block;
-    margin:0 auto;
-}
-	
-/* Style rule for hero image */
-#hero {
-    clear: center;
-    position: center;
-    width: 50%;
-    border: solid 5px;
-    height:auto;
-    display: block;
-    margin: 0 auto;
-}
-.round {
-    border-radius: 75%;
-
-}
-
-footer {
-    text-align: center;
-    background-color: #19380F;
-    font-size: 0.85em;
-    color: bisque;
-    font-weight: bold;
-}
-}
-
-/* Media Query for Large Desktop Viewport */
-@media screen and (min-width:1920px), print {
-    /* Desktop Viewport: Show tab-desk class, hide mobile class */
-.tablet-desktop {
-        display: block;
-    }
-
-header {
-    text-align: center;
-    background-image: url(comp2page/images/grass.jpg);
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-size: 2em;
-    margin-top: 0.5em;
-}
-
-h1{
-    font-family: 'Garamond', 'Times New Roman', serif;
-    font-weight: bold;
-    color:aliceblue;
-    text-shadow: 2px 2px 5px ;
-    text-wrap: balance;
-    text-align: center;
-    margin:0 auto;
-}
-
-    /* Large Desktop Viewport: Style rules for nav area */
-/* Style rule for hero image */
-#hero {
-    clear: center;
-    position: center;
-    width: 50%;
-    border: solid 5px;
-    height:auto;
-    display: block;
-    margin: 0 auto;
-}
-
-
-nav{
-	width: 75%;
-	padding:10px;
-	background-color: transparent;
-	margin:0 auto;/*centers the layout in browser*/
-}
-
-nav ul {
-    list-style-type: none;
-    margin:0 auto;
-	list-style:none;
-	text-align: center;
-	background-color: transparent;
-}
-
-nav li {
-    font-size: 1.5em;
-    font-family: Verdana, Arial, sans-serif;
-    font-weight: bold;
-    border-top: 1px solid ;
-    display:inline-block;
-    margin:0 auto;
-}
-
-
-    footer {
-    text-align: center;
-    background-color: #19380F;
-    font-size: 0.85em;
-    color: bisque;
-    font-weight: bold;
-}
 }
 }
